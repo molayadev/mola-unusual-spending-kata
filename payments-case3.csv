@@ -1,0 +1,11 @@
+product,category,price,date,userId
+Groceries,groceries,150.00,2025-10-05,user3
+Gas,transport,80.00,2025-10-12,user3
+Utilities,bills,120.00,2025-10-15,user3
+Shopping,shopping,300.00,2025-10-20,user3
+Weekly Groceries,groceries,160.00,2025-11-05,user3
+Taxi,transport,85.00,2025-11-08,user3
+Electricity,bills,125.00,2025-11-10,user3
+New Clothes,shopping,750.00,2025-11-15,user3
+Electronics,electronics,1200.00,2025-11-18,user3
+Gaming,entertainment,400.00,2025-11-22,user3

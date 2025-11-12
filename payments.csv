@@ -1,0 +1,11 @@
+product,category,price,date,userId
+Netflix Subscription,entertainment,15.99,2025-10-15,user123
+Movie Tickets,entertainment,45.00,2025-10-20,user123
+Restaurant Dinner,restaurants,85.00,2025-10-22,user123
+Golf Equipment,golf,250.00,2025-10-25,user123
+Groceries,groceries,120.00,2025-10-10,user123
+Plane Ticket,travel,450.00,2025-11-05,user123
+Hotel Booking,travel,478.00,2025-11-08,user123
+Fine Dining,restaurants,165.00,2025-11-10,user123
+Groceries,groceries,148.00,2025-11-12,user123
+Concert Tickets,entertainment,90.00,2025-11-15,user123

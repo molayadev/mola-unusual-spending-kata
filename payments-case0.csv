@@ -1,0 +1,5 @@
+product,category,price,date,userId
+Netflix,entertainment,15.99,2025-10-15,user0
+Dinner,restaurants,80.00,2025-10-20,user0
+Golf Club,golf,200.00,2025-10-25,user0        
+Firebase,electronics,200.00,2025-10-25,user0

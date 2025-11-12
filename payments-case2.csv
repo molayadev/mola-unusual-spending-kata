@@ -1,0 +1,9 @@
+product,category,price,date,userId
+Movie,entertainment,50.00,2025-10-10,user2
+Lunch,restaurants,40.00,2025-10-15,user2
+Gas,transport,60.00,2025-10-20,user2
+Concert,entertainment,150.00,2025-11-05,user2
+Dinner Party,restaurants,200.00,2025-11-10,user2
+Uber,transport,90.00,2025-11-15,user2
+Flight Ticket,travel,800.00,2025-11-20,user2
+Hotel,travel,500.00,2025-11-22,user2

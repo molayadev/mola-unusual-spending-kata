@@ -1,0 +1,9 @@
+product,category,price,date,userId
+Streaming,entertainment,25.00,2025-10-05,user4
+Coffee,food,15.00,2025-10-08,user4
+Books,education,80.00,2025-10-12,user4
+Gym,health,100.00,2025-10-15,user4
+Movie,entertainment,20.00,2025-11-05,user4
+Breakfast,food,12.00,2025-11-07,user4
+Course,education,75.00,2025-11-10,user4
+Vitamins,health,95.00,2025-11-12,user4

@@ -1,0 +1,10 @@
+product,category,price,date,userId
+Netflix,entertainment,15.99,2025-10-15,user1
+Dinner,restaurants,80.00,2025-10-20,user1
+Golf Club,golf,200.00,2025-10-25,user1        
+Firebase,electronics,200.00,2025-10-25,user1
+Groceries,groceries,100.00,2025-10-10,user1
+Concert Tickets,entertainment,120.00,2025-11-05,user1
+Fine Dining,restaurants,250.00,2025-11-12,user1
+Golf Tournament,golf,450.00,2025-11-18,user1
+Weekly Groceries,groceries,105.00,2025-11-08,user1
